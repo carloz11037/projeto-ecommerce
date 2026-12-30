@@ -4,7 +4,7 @@ Projeto de dados de ponta a ponta para responder: **onde a loja perde receita e 
 
 #### **Dashboard**
 
-![1798666829869](image/README/1798666829869.png)
+<img width="1737" height="985" alt="dashboard" src="https://github.com/user-attachments/assets/8463c308-8cb6-472d-af82-a9a16b39edca" />
 
 ## Arquitetura
 
